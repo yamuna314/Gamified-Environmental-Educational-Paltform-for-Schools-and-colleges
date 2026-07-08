@@ -1,0 +1,9 @@
+{
+  "short_name": "EcoQuest",
+  "name": "EcoQuest - Gamified Environmental Education Platform",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1b8a4c",
+  "background_color": "#ffffff"
+}

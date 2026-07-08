@@ -1,0 +1,99 @@
+:root {
+  --eco-primary: #1b8a4c;
+  --eco-primary-dark: #146639;
+  --eco-secondary: #ffb703;
+  --eco-accent: #219ebc;
+  --eco-bg: #f4f9f6;
+  --eco-danger: #d64545;
+  --eco-text: #1e2a24;
+}
+
+body {
+  background-color: var(--eco-bg);
+  color: var(--eco-text);
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.navbar-eco {
+  background: linear-gradient(90deg, var(--eco-primary), var(--eco-primary-dark));
+}
+
+.navbar-eco .navbar-brand,
+.navbar-eco .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.btn-eco {
+  background-color: var(--eco-primary);
+  border-color: var(--eco-primary);
+  color: #fff;
+}
+.btn-eco:hover {
+  background-color: var(--eco-primary-dark);
+  border-color: var(--eco-primary-dark);
+  color: #fff;
+}
+
+.card-eco {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(27, 138, 76, 0.12);
+  transition: transform 0.15s ease-in-out;
+}
+.card-eco:hover {
+  transform: translateY(-4px);
+}
+
+.sidebar {
+  min-height: calc(100vh - 56px);
+  background: #ffffff;
+  border-right: 1px solid #e5efe9;
+}
+
+.sidebar .nav-link {
+  color: var(--eco-text);
+  border-radius: 8px;
+  margin-bottom: 4px;
+}
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background-color: var(--eco-primary);
+  color: #fff;
+}
+
+.badge-tier-BRONZE { background-color: #cd7f32; }
+.badge-tier-SILVER { background-color: #9ea7ad; }
+.badge-tier-GOLD { background-color: #ffb703; color:#3a2c00; }
+.badge-tier-PLATINUM { background-color: #6f42c1; }
+
+.leaderboard-row-1 { background: linear-gradient(90deg, #fff7e0, transparent); font-weight:700; }
+.leaderboard-row-2 { background: linear-gradient(90deg, #f1f1f1, transparent); font-weight:600; }
+.leaderboard-row-3 { background: linear-gradient(90deg, #fbe7d9, transparent); font-weight:600; }
+
+.points-pill {
+  background-color: var(--eco-secondary);
+  color: #3a2c00;
+  border-radius: 20px;
+  padding: 2px 12px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.progress-eco .progress-bar {
+  background-color: var(--eco-primary);
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e9f7ef 0%, #d3ede0 100%);
+}
+
+.auth-card {
+  max-width: 460px;
+  width: 100%;
+  border-radius: 18px;
+}
